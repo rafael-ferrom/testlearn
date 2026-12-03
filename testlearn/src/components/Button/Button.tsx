@@ -1,7 +1,11 @@
 
-const Button = () => {
+interface IButtonProps {
+    disabled: boolean
+}
+
+const Button = ({disabled}: IButtonProps) => {
   return (
-    <button>Click me</button>
+    <button disabled={disabled}>Click me</button>
   )
 }
 

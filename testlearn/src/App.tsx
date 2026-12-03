@@ -5,7 +5,7 @@ function App() {
  
 
   return (
-    <Button />
+    <Button disabled={false}/>
   )
 }
 
