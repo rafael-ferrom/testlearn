@@ -4,8 +4,15 @@ import Button from './Button'
 import '@testing-library/jest-dom/vitest'
 
 test('Buttons render', () => {
-    render(<Button></Button>)
+    render(<Button disabled></Button>)
 
     const button = screen.getByRole('button')
     expect(button).toHaveTextContent('Click me')
+})
+
+test('Buttons render', () => {
+    render(<Button disabled></Button>)
+
+    const button = screen.getByRole('button')
+    expect(button).toBeDisabled()
 })
