@@ -1,12 +1,11 @@
-import Button from "./components/Button/Button"
-
+import Action from "./components/Action/Action"
 
 function App() {
- 
 
   return (
-    <Button disabled={false}/>
+    <Action></Action>
   )
+
 }
 
 export default App
