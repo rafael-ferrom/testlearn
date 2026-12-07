@@ -31,3 +31,12 @@ describe('Edge cases to format functions', () => {
         })
     })
 })
+
+describe('Unexpected entries to format functions', () => {
+    it('Returns negative number ', () => {
+        expect(formatNumber(-1500)).toBe("-1500")
+    })
+    it('returns NaN for NaN', () => {
+        expect(formatNumber(NaN)).toBe("NaN")
+    })
+})
