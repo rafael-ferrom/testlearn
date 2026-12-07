@@ -12,3 +12,22 @@ describe('Format function', () => {
         expect(formatNumber(2800000)).toBe("2.8M")
     })
 })
+
+describe('Edge cases to format functions', () => {
+    describe('Edge case in K format', () => {
+        it('Number one unit below the limit value',() => {
+            expect(formatNumber(999)).toBe("999")
+        })
+        it('Exact value in condition',() => {
+            expect(formatNumber(1000)).toBe("1.0K")
+        })
+    })
+    describe('Edge case in M format', () => {
+        it('Number one unit below the limit value', () => {
+            expect(formatNumber(999999)).toBe("1000.0K")
+        })
+        it('Exact value in condition', () => {
+            expect(formatNumber(1000000)).toBe("1.0M")
+        })
+    })
+})
